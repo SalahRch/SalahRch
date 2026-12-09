@@ -1,5 +1,5 @@
 ## Hi there 👋
-<h1 align="center">I'm Salaheddine</h1>
+<h1 align="center">I'm Salah</h1>
 <h3 align="center">Software Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=SalahRch&label=Profile%20views&color=0e75b6&style=flat" alt="SalahRch" /> </p>
